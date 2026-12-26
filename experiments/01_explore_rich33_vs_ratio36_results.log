@@ -1,0 +1,38 @@
+
+=== Baseline-12 (W=500) (n_feats=12, time=761.1s) ===
+  RF (Reg)           | 5-Class: 61.53 +/- 3.25% | MacroF1: 0.6185 | BinAcc: 84.34% | Fault1-4 Only: 67.00%
+  RF (200,d=12)      | 5-Class: 64.89 +/- 1.41% | MacroF1: 0.6493 | BinAcc: 84.78% | Fault1-4 Only: 69.64%
+  ExtraTrees (200)   | 5-Class: 66.09 +/- 1.29% | MacroF1: 0.6619 | BinAcc: 85.06% | Fault1-4 Only: 71.57%
+  HistGB             | 5-Class: 63.83 +/- 2.09% | MacroF1: 0.6371 | BinAcc: 84.72% | Fault1-4 Only: 69.03%
+  SVM-RBF (C=1)      | 5-Class: 67.16 +/- 2.84% | MacroF1: 0.6698 | BinAcc: 85.97% | Fault1-4 Only: 72.33%
+  SVM-RBF (C=10)     | 5-Class: 66.51 +/- 2.39% | MacroF1: 0.6624 | BinAcc: 85.46% | Fault1-4 Only: 72.44%
+  MLP (128,64)       | 5-Class: 68.36 +/- 1.34% | MacroF1: 0.6827 | BinAcc: 87.50% | Fault1-4 Only: 73.09%
+
+=== Rich-IC-33 (W=500) (n_feats=33, time=755.4s) ===
+  RF (Reg)           | 5-Class: 72.51 +/- 2.21% | MacroF1: 0.7306 | BinAcc: 87.59% | Fault1-4 Only: 77.63%
+  RF (200,d=12)      | 5-Class: 78.29 +/- 1.87% | MacroF1: 0.7837 | BinAcc: 90.09% | Fault1-4 Only: 81.37%
+  ExtraTrees (200)   | 5-Class: 79.31 +/- 1.85% | MacroF1: 0.7938 | BinAcc: 90.72% | Fault1-4 Only: 82.91%
+  HistGB             | 5-Class: 79.45 +/- 3.01% | MacroF1: 0.7930 | BinAcc: 91.31% | Fault1-4 Only: 82.93%
+  SVM-RBF (C=1)      | 5-Class: 80.36 +/- 2.35% | MacroF1: 0.8020 | BinAcc: 91.59% | Fault1-4 Only: 83.69%
+  SVM-RBF (C=10)     | 5-Class: 79.64 +/- 1.85% | MacroF1: 0.7947 | BinAcc: 90.91% | Fault1-4 Only: 83.43%
+  MLP (128,64)       | 5-Class: 79.59 +/- 2.84% | MacroF1: 0.7953 | BinAcc: 90.94% | Fault1-4 Only: 83.27%
+
+=== Rich-IC-33 (W=700) (n_feats=33, time=605.7s) ===
+  RF (Reg)           | 5-Class: 74.86 +/- 2.78% | MacroF1: 0.7554 | BinAcc: 88.21% | Fault1-4 Only: 79.03%
+  RF (200,d=12)      | 5-Class: 80.11 +/- 2.94% | MacroF1: 0.8007 | BinAcc: 90.35% | Fault1-4 Only: 84.23%
+  ExtraTrees (200)   | 5-Class: 81.48 +/- 2.85% | MacroF1: 0.8143 | BinAcc: 91.09% | Fault1-4 Only: 85.71%
+  HistGB             | 5-Class: 81.98 +/- 4.01% | MacroF1: 0.8174 | BinAcc: 91.62% | Fault1-4 Only: 85.23%
+  SVM-RBF (C=1)      | 5-Class: 82.66 +/- 2.86% | MacroF1: 0.8248 | BinAcc: 92.11% | Fault1-4 Only: 86.57%
+  SVM-RBF (C=10)     | 5-Class: 81.26 +/- 2.65% | MacroF1: 0.8113 | BinAcc: 90.93% | Fault1-4 Only: 85.77%
+  MLP (128,64)       | 5-Class: 82.45 +/- 3.59% | MacroF1: 0.8226 | BinAcc: 92.24% | Fault1-4 Only: 85.71%
+
+=== Rich-IC+Ratio-36 (W=500) (n_feats=36, time=605.8s) ===
+  RF (Reg)           | 5-Class: 85.53 +/- 3.77% | MacroF1: 0.8568 | BinAcc: 99.81% | Fault1-4 Only: 85.37%
+  RF (200,d=12)      | 5-Class: 95.77 +/- 1.92% | MacroF1: 0.9578 | BinAcc: 99.86% | Fault1-4 Only: 94.71%
+  ExtraTrees (200)   | 5-Class: 96.74 +/- 1.86% | MacroF1: 0.9675 | BinAcc: 99.91% | Fault1-4 Only: 96.09%
+  HistGB             | 5-Class: 96.94 +/- 1.14% | MacroF1: 0.9695 | BinAcc: 99.93% | Fault1-4 Only: 95.88%
+  SVM-RBF (C=1)      | 5-Class: 93.97 +/- 2.06% | MacroF1: 0.9393 | BinAcc: 99.84% | Fault1-4 Only: 93.35%
+  SVM-RBF (C=10)     | 5-Class: 94.30 +/- 1.61% | MacroF1: 0.9427 | BinAcc: 99.88% | Fault1-4 Only: 94.15%
+  MLP (128,64)       | 5-Class: 93.92 +/- 2.32% | MacroF1: 0.9391 | BinAcc: 99.91% | Fault1-4 Only: 93.19%
+
+Total elapsed: 2728.9s

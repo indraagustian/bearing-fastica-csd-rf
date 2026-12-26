@@ -1,0 +1,19 @@
+class,class_name,pos,rpm,file,rows,n_nan,S1_std,S2_std,S3_std,S4_std
+0,Normal (0 balls),1,242,Bearing_1_Bola_Lepas_posisi_1.csv,18000,0,0.092,0.348,0.1981,0.5819
+0,Normal (0 balls),2,490,Bearing_1_Bola_Lepas_posisi_2.csv,18000,0,0.152,0.5018,0.294,0.663
+0,Normal (0 balls),3,662,Bearing_1_Bola_Lepas_posisi_3.csv,18000,0,0.3123,0.6054,0.4843,0.6473
+1,Fault 1 (1 ball),1,242,Bearing_1_Bola_Lepas_posisi_1.csv,18000,0,0.092,0.348,0.1981,0.5819
+1,Fault 1 (1 ball),2,490,Bearing_1_Bola_Lepas_posisi_2.csv,18000,0,0.152,0.5018,0.294,0.663
+1,Fault 1 (1 ball),3,662,Bearing_1_Bola_Lepas_posisi_3.csv,18000,0,0.3123,0.6054,0.4843,0.6473
+2,Fault 2 (2 balls),1,242,Bearing_2_Bola_Lepas_posisi_1.csv,18000,0,0.1059,0.4179,0.1988,0.55
+2,Fault 2 (2 balls),2,490,Bearing_2_Bola_Lepas_posisi_2.csv,18000,0,0.1657,0.4541,0.3,0.6954
+2,Fault 2 (2 balls),3,662,Bearing_2_Bola_Lepas_posisi_3.csv,18000,0,0.1918,0.5945,0.3648,0.6232
+3,Fault 3 (3 balls),1,242,Bearing_3_Bola_Lepas_posisi_1.csv,18000,0,0.1247,0.4414,0.2856,0.4011
+3,Fault 3 (3 balls),2,490,Bearing_3_Bola_Lepas_posisi_2.csv,18000,0,0.1268,0.4511,0.249,0.6876
+3,Fault 3 (3 balls),3,662,Bearing_3_Bola_Lepas_posisi_3.csv,18000,0,0.2556,0.6273,0.3899,0.6526
+4,Fault 4 (4 balls),1,242,Bearing_4_Bola_Lepas_posisi_1.csv,18000,0,0.1217,0.3983,0.2232,0.5519
+4,Fault 4 (4 balls),2,490,Bearing_4_Bola_Lepas_posisi_2.csv,18000,0,0.1667,0.3735,0.3551,0.6501
+4,Fault 4 (4 balls),3,662,Bearing_4_Bola_Lepas_posisi_3.csv,18000,0,0.272,0.5808,0.5244,0.626
+-1,Diagnostic Tanpa Pelumas,1,242,Tanpa_Pelumas_posisi_1.csv,18000,0,0.105,0.3445,0.1967,0.513
+-1,Diagnostic Tanpa Pelumas,2,490,Tanpa_Pelumas_posisi_2.csv,18000,0,0.1297,0.4767,0.2155,0.6572
+-1,Diagnostic Tanpa Pelumas,3,662,Tanpa_Pelumas_posisi_3.csv,18000,0,0.2096,0.6048,0.3642,0.6563

@@ -1,32 +1,42 @@
 cff-version: 1.2.0
-message: "If you use this software, dataset, or block cross-validation scripts, please cite this work as below."
-title: "Bearing Fault Severity Classification Using FastICA-CSD Separation and Random Forest: FAIR Supplementary Material and Reproducibility Repository"
-type: software
+message: "If you use this code, dataset, or trained models, please cite this repository."
+title: "FastICA-CSD Signal Separation and Enriched Time-Spectral Features for Multi-Channel Bearing Fault Diagnosis: An Empirical Study"
+version: 2.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/indraagustian/bearing-fastica-csd-rf"
+doi: 10.5281/zenodo.25650457
 authors:
   - family-names: Agustian
     given-names: Indra
+    orcid: "https://orcid.org/0000-0002-8847-4205"
     affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia"
+    email: "indraagustian@unib.ac.id"
   - family-names: Suhari
     given-names: Ahmad Riznandi
-    affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia"
+    orcid: "https://orcid.org/0009-0009-5327-9395"
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia; School of Science and Technology, Tokai University, Tokyo, Japan"
+    email: "ahmadriznandisuhari2599@mail.ugm.ac.id"
   - family-names: Suryadi
     given-names: Dedi
-    email: "dedi_suryadi@unib.ac.id"
+    orcid: "https://orcid.org/0000-0002-0841-0376"
     affiliation: "Department of Mechanical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia"
+    email: "dedi_suryadi@unib.ac.id"
   - family-names: Faurina
     given-names: Ruvita
+    orcid: "https://orcid.org/0000-0001-5829-8135"
     affiliation: "Department of Informatics, Faculty of Engineering, University of Bengkulu, Indonesia"
+    email: "ruvita.faurina@unib.ac.id"
   - family-names: Daratha
     given-names: Novalio
+    orcid: "https://orcid.org/0000-0002-7714-4104"
     affiliation: "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia"
+    email: "ndaratha@unib.ac.id"
 keywords:
-  - bearing fault severity classification
+  - bearing fault diagnosis
   - blind source separation
   - FastICA
   - cross spectral density
-  - random forest
-  - block cross-validation
-repository-code: "https://github.com/indraagustian/bearing-fastica-csd-rf"
-url: "https://github.com/indraagustian/bearing-fastica-csd-rf"
-date-released: 2026-11-22
-license: MIT
+  - spectral-impulse features
+  - zero-leakage validation
+  - MPU6050

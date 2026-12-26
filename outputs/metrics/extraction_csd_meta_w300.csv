@@ -1,0 +1,16 @@
+class,class_name,pos,rpm,source_file,target_sensor,selected_ic,max_coherence,n_windows
+0,Normal (0 balls),1,242,Bearing_1_Bola_Lepas_posisi_1.csv,Sensor 1,0,0.7374,708
+0,Normal (0 balls),2,490,Bearing_1_Bola_Lepas_posisi_2.csv,Sensor 1,0,0.9908,708
+0,Normal (0 balls),3,662,Bearing_1_Bola_Lepas_posisi_3.csv,Sensor 1,0,0.9271,708
+1,Fault 1 (1 ball),1,242,Bearing_1_Bola_Lepas_posisi_1.csv,Sensor 3,1,0.758,708
+1,Fault 1 (1 ball),2,490,Bearing_1_Bola_Lepas_posisi_2.csv,Sensor 3,2,0.6371,708
+1,Fault 1 (1 ball),3,662,Bearing_1_Bola_Lepas_posisi_3.csv,Sensor 3,1,0.9702,708
+2,Fault 2 (2 balls),1,242,Bearing_2_Bola_Lepas_posisi_1.csv,Sensor 3,1,0.4583,708
+2,Fault 2 (2 balls),2,490,Bearing_2_Bola_Lepas_posisi_2.csv,Sensor 3,2,0.8739,708
+2,Fault 2 (2 balls),3,662,Bearing_2_Bola_Lepas_posisi_3.csv,Sensor 3,1,0.9707,708
+3,Fault 3 (3 balls),1,242,Bearing_3_Bola_Lepas_posisi_1.csv,Sensor 3,1,0.6266,708
+3,Fault 3 (3 balls),2,490,Bearing_3_Bola_Lepas_posisi_2.csv,Sensor 3,1,0.9503,708
+3,Fault 3 (3 balls),3,662,Bearing_3_Bola_Lepas_posisi_3.csv,Sensor 3,1,0.9968,708
+4,Fault 4 (4 balls),1,242,Bearing_4_Bola_Lepas_posisi_1.csv,Sensor 3,1,0.9268,708
+4,Fault 4 (4 balls),2,490,Bearing_4_Bola_Lepas_posisi_2.csv,Sensor 3,1,0.9361,708
+4,Fault 4 (4 balls),3,662,Bearing_4_Bola_Lepas_posisi_3.csv,Sensor 3,2,0.9637,708

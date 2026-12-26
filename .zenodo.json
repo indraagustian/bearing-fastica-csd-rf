@@ -1,0 +1,43 @@
+{
+  "title": "Code and Data for: FastICA-CSD Signal Separation and Enriched Time-Spectral Features for Multi-Channel Bearing Fault Diagnosis",
+  "description": "End-to-end reproducible Python pipeline, Jupyter notebooks, 15 raw 4-channel MPU6050 vibration CSV files (18,000 samples each), processed feature datasets (W=300, 500, 700), benchmark metric tables, and hold-out trained models supporting the Journal of Automation and Intelligence submission.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Agustian, Indra",
+      "affiliation": "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia",
+      "orcid": "0000-0002-8847-4205"
+    },
+    {
+      "name": "Suhari, Ahmad Riznandi",
+      "affiliation": "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia; School of Science and Technology, Tokai University, Tokyo, Japan",
+      "orcid": "0009-0009-5327-9395"
+    },
+    {
+      "name": "Suryadi, Dedi",
+      "affiliation": "Department of Mechanical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia",
+      "orcid": "0000-0002-0841-0376"
+    },
+    {
+      "name": "Faurina, Ruvita",
+      "affiliation": "Department of Informatics, Faculty of Engineering, University of Bengkulu, Indonesia",
+      "orcid": "0000-0001-5829-8135"
+    },
+    {
+      "name": "Daratha, Novalio",
+      "affiliation": "Department of Electrical Engineering, Faculty of Engineering, University of Bengkulu, Indonesia",
+      "orcid": "0000-0002-7714-4104"
+    }
+  ],
+  "keywords": [
+    "bearing fault diagnosis",
+    "blind source separation",
+    "FastICA",
+    "cross spectral density",
+    "spectral-impulse features",
+    "zero-leakage validation",
+    "MPU6050"
+  ],
+  "notes": "Funded by Universitas Bengkulu and LPPM Universitas Bengkulu under the Fundamental Research Scheme (Penelitian Fundamental Universitas Bengkulu) 2022."
+}

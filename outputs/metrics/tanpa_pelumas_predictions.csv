@@ -1,0 +1,31 @@
+model,pos,rpm,predicted_class,count,pct
+SVM (RBF),1,242,0,0,0.0
+SVM (RBF),1,242,1,448,64.74
+SVM (RBF),1,242,2,6,0.87
+SVM (RBF),1,242,3,238,34.39
+SVM (RBF),1,242,4,0,0.0
+Random Forest (Nested-CV),1,242,0,0,0.0
+Random Forest (Nested-CV),1,242,1,596,86.13
+Random Forest (Nested-CV),1,242,2,71,10.26
+Random Forest (Nested-CV),1,242,3,25,3.61
+Random Forest (Nested-CV),1,242,4,0,0.0
+SVM (RBF),2,490,0,503,72.69
+SVM (RBF),2,490,1,0,0.0
+SVM (RBF),2,490,2,189,27.31
+SVM (RBF),2,490,3,0,0.0
+SVM (RBF),2,490,4,0,0.0
+Random Forest (Nested-CV),2,490,0,516,74.57
+Random Forest (Nested-CV),2,490,1,0,0.0
+Random Forest (Nested-CV),2,490,2,176,25.43
+Random Forest (Nested-CV),2,490,3,0,0.0
+Random Forest (Nested-CV),2,490,4,0,0.0
+SVM (RBF),3,662,0,352,50.87
+SVM (RBF),3,662,1,0,0.0
+SVM (RBF),3,662,2,316,45.66
+SVM (RBF),3,662,3,23,3.32
+SVM (RBF),3,662,4,1,0.14
+Random Forest (Nested-CV),3,662,0,286,41.33
+Random Forest (Nested-CV),3,662,1,0,0.0
+Random Forest (Nested-CV),3,662,2,370,53.47
+Random Forest (Nested-CV),3,662,3,36,5.2
+Random Forest (Nested-CV),3,662,4,0,0.0

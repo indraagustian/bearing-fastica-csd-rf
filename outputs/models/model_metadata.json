@@ -1,0 +1,101 @@
+{
+  "saved_at_utc": "2026-11-23T05:35:45.506474+00:00",
+  "feature_set": "rich33",
+  "training_protocol": "Split-First Chronological Blocks 1-4 (14,400 samples/stream), W=700, step=25, Welch nperseg=100",
+  "holdout_protocol": "Block 5 (last 3,600 samples/stream, 0% overlap/preprocessing leakage)",
+  "best_rf_params": {
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "min_samples_split": 10,
+    "n_estimators": 200
+  },
+  "feature_columns": [
+    "mean",
+    "std",
+    "max",
+    "min",
+    "kurtosis",
+    "skew",
+    "psd_mean",
+    "psd_std",
+    "psd_kurtosis",
+    "psd_skew",
+    "psd_max",
+    "psd_min",
+    "rms",
+    "ptp",
+    "iqr",
+    "abs_mean",
+    "crest_factor",
+    "impulse_factor",
+    "shape_factor",
+    "zcr",
+    "diff1_rms",
+    "diff1_kurtosis",
+    "diff2_rms",
+    "psd_bp_0",
+    "psd_bp_1",
+    "psd_bp_2",
+    "psd_bp_3",
+    "spectral_centroid",
+    "spectral_spread",
+    "spectral_entropy",
+    "spectral_flatness",
+    "psd_peak_ratio",
+    "psd_peak_loc"
+  ],
+  "class_names": {
+    "0": "Normal (0 balls)",
+    "1": "Fault 1 (1 ball)",
+    "2": "Fault 2 (2 balls)",
+    "3": "Fault 3 (3 balls)",
+    "4": "Fault 4 (4 balls)"
+  },
+  "holdout_summary": [
+    {
+      "model": "SVM (RBF)",
+      "holdout_5class_acc_pct": 80.46,
+      "binary_acc_pct": 92.88,
+      "binary_precision": 0.9438,
+      "binary_recall": 0.9687,
+      "binary_f1": 0.9561,
+      "binary_roc_auc": 0.9672
+    },
+    {
+      "model": "MLP (ANN)",
+      "holdout_5class_acc_pct": 79.09,
+      "binary_acc_pct": 91.05,
+      "binary_precision": 0.9315,
+      "binary_recall": 0.9587,
+      "binary_f1": 0.9449,
+      "binary_roc_auc": 0.9688
+    },
+    {
+      "model": "Extra Trees (200)",
+      "holdout_5class_acc_pct": 77.55,
+      "binary_acc_pct": 92.02,
+      "binary_precision": 0.9213,
+      "binary_recall": 0.9843,
+      "binary_f1": 0.9518,
+      "binary_roc_auc": 0.983
+    },
+    {
+      "model": "HistGradientBoosting",
+      "holdout_5class_acc_pct": 76.87,
+      "binary_acc_pct": 89.46,
+      "binary_precision": 0.8976,
+      "binary_recall": 0.9801,
+      "binary_f1": 0.937,
+      "binary_roc_auc": 0.9623
+    },
+    {
+      "model": "Random Forest (Nested-CV)",
+      "holdout_5class_acc_pct": 75.27,
+      "binary_acc_pct": 90.66,
+      "binary_precision": 0.9079,
+      "binary_recall": 0.9829,
+      "binary_f1": 0.9439,
+      "binary_roc_auc": 0.9743
+    }
+  ]
+}
